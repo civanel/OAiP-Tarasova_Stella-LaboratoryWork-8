@@ -1,0 +1,28 @@
+﻿<Window x:Class="WpfApp13.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Список друзей" Height="400" Width="500">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBox x:Name="CommandTextBox" 
+                 Grid.Row="0" 
+                 Height="30" 
+                 KeyDown="CommandTextBox_KeyDown"/>
+
+        <ListBox x:Name="LinkedListTextBox" 
+                 Grid.Row="1" 
+                 Margin="0,10"/>
+
+        <TextBox x:Name="HistoryTextBox" 
+                 Grid.Row="2" 
+                 Height="100" 
+                 IsReadOnly="True"
+                 VerticalScrollBarVisibility="Auto"/>
+    </Grid>
+</Window>
